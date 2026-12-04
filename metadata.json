@@ -1,0 +1,6 @@
+{
+  "name": "ScratchTS — Scratch .sb3 to TypeScript Compiler",
+  "description": "Convert Scratch 3.0 (.sb3) projects of any file size into clean React and TypeScript projects with sprites, scripts, costumes, backdrops, and sounds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
